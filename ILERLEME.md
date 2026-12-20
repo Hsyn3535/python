@@ -61,4 +61,9 @@
 16.12.2026 | Kaggle Pandas ders 4 anlatım (ders4_gruplama_siralama.py) | 60 dk
 17.12.2026 | DataLemur 206 (ARITHMETIC) | 35 dk
 17.12.2026 | Kaggle Pandas ders 4 alıştırma | 45 dk
-sonraki adim: ders 3-4 çiftlik alıştırması (alistirma_ders3.py), DataLemur 207 (MATH FUNCTIONS), Kaggle Pandas ders 5 anlatım 
+18.12.2026 | DataLemur 207 (MATH FUNCTIONS) | 20 dk
+18.12.2026 | Ders 3-4 çiftlik alıştırması (alistirma_ders3.py) | 90 dk
+20.12.2026 | DataLemur 208 (DIVISION) | 20 dk
+20.12.2026 | Kaggle Pandas ders 5 anlatım (ders5_tipler_eksik.py) | 15 dk
+20.12.2026 | DataLemur 209 (NULL) | 15 dk
+sonraki adim: DataLemur 210 (CASE), Kaggle Pandas ders 6 anlatım (ders6_ad_birlestirme.py), ders 5-6 çiftlik alıştırması

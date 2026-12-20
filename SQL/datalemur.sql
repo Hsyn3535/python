@@ -37,20 +37,20 @@ WHERE ticker = 'NFLX';
 --Be sure to also order your results by price, in descending order.
 SELECT 
   ticker,
-  MIN(open)
+  MIN(open) AS en_dusuk
 FROM stock_prices
 GROUP BY ticker
-ORDER BY min desc;
+ORDER BY en_dusuk desc;
 
 
---uppose you are given a table of candidates and their skills. How many candidates possess each of the different skills?
+--Suppose you are given a table of candidates and their skills. How many candidates possess each of the different skills?
 --Sort your answers based on the count of candidates, from highest to lowest.
 SELECT
   skill,
-  COUNT(skill)
+  COUNT(skill) AS aday_sayisi
 FROM candidates
 GROUP BY skill
-ORDER BY count DESC;
+ORDER BY aday_sayisi DESC;
 
 
 --204 HAVING
@@ -93,7 +93,7 @@ INNER JOIN users
   ON trades.user_id = users.user_id
 WHERE status = 'Completed'
 GROUP BY city
-ORDER BY COUNT(status) DESC
+ORDER BY total_orders DESC
 LIMIT 3;
 
 
@@ -133,6 +133,40 @@ ORDER BY difference DESC;
 
 SELECT ticker, COUNT(*) AS sayim
 FROM stock_prices
-WHERE ((close - open) / open) > 0.10 OR ((open - close) / open) > 0.10 
+WHERE ABS(close-open) / open > 0.10
 GROUP BY ticker
 ORDER BY sayim DESC;
+
+
+--207 MATH FUNCTIONS
+
+
+--For all Merck drugs, output the drug name, and the unit cost for each drug, rounded up to the nearest dollar. Order it from cheapest to most expensive drug.
+SELECT drug, CEIL(total_sales/units_sold) AS unit_cost 
+FROM pharmacy_sales
+WHERE manufacturer = 'Merck' 
+ORDER BY unit_cost ASC;
+
+
+
+--208 SQL DIVISION
+
+
+--You're trying to find the mean number of items per order on Alibaba,
+--rounded to 1 decimal place using tables which includes information on the count of items in each order (item_count table)
+--and the corresponding number of orders for each item count (order_occurrences table).
+
+SELECT ROUND(SUM(item_count*order_occurrences)::DECIMAL/SUM(order_occurrences),1) AS mean
+FROM items_per_order;
+
+
+--209 SQL NULL
+
+
+--Tesla is investigating production bottlenecks and they need your help to extract the relevant data.
+--Write a query to determine which parts have begun the assembly process but are not yet finished
+
+SELECT part, assembly_step
+FROM parts_assembly
+WHERE finish_date IS NULL;
+
