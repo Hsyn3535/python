@@ -1,7 +1,7 @@
 #Native accessors
 import pandas as pd
 import os
-os.chdir(r"C:\Users\Administrator\Desktop\python-ogrenme\02-pandas")
+os.chdir(r"C:\Users\Administrator\Desktop\python\02-pandas")
 print(os.getcwd())
 
 sut = pd.read_csv("sut.txt", sep=";")

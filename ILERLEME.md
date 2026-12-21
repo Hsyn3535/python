@@ -66,4 +66,6 @@
 20.12.2026 | DataLemur 208 (DIVISION) | 20 dk
 20.12.2026 | Kaggle Pandas ders 5 anlatım (ders5_tipler_eksik.py) | 15 dk
 20.12.2026 | DataLemur 209 (NULL) | 15 dk
-sonraki adim: DataLemur 210 (CASE), Kaggle Pandas ders 6 anlatım (ders6_ad_birlestirme.py), ders 5-6 çiftlik alıştırması
+21.12.2026 | DataLemur 210 (CASE) | 35 dk
+21.12.2026 | Kaggle Pandas ders 6 anlatım (ders6_ad_birlestirme.py) | 35 dk
+sonraki adim: ders 5-6 çiftlik alıştırması, DataLemur 211 (JOINS)

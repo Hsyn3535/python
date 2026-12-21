@@ -170,3 +170,33 @@ SELECT part, assembly_step
 FROM parts_assembly
 WHERE finish_date IS NULL;
 
+
+
+--210 SQL CASE
+
+
+
+--Display the actor and character's name, platform, average likes, and the corresponding likes category.
+--Sort the results by average likes.
+SELECT actor, character, platform, avg_likes,
+    CASE
+      WHEN avg_likes >= 15000 THEN 'Super Likes'
+      WHEN avg_likes < 5000 THEN 'Low Likes'
+      ELSE 'Good Likes'
+    END AS corresponding_likes 
+FROM marvel_avengers
+ORDER BY avg_likes DESC;
+
+
+--Write a query that calculates the total viewership for laptops and mobile devices where mobile is defined as the sum of tablet and phone viewership.
+--Output the total viewership for laptops as laptop_reviews and the total viewership for mobile devices as mobile_views.
+
+SELECT COUNT(CASE
+WHEN device_type = 'laptop' THEN 1
+ELSE NULL
+END) AS laptop_views,
+COUNT(CASE
+WHEN device_type = 'phone' OR device_type = 'tablet' THEN 1
+ELSE NULL
+END) AS mobile_views
+FROM viewership;

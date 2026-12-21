@@ -1,7 +1,7 @@
 import os
 import pandas as pd
 import duckdb
-os.chdir(r"C:\Users\Administrator\Desktop\python-ogrenme")
+os.chdir(r"C:\Users\Administrator\Desktop\python")
 
 
 #%% Hazırlık (hazır verildi, sadece çalıştır)

@@ -1,6 +1,6 @@
 import os
 import pandas as pd
-os.chdir(r"C:\Users\Administrator\Desktop\python-ogrenme")
+os.chdir(r"C:\Users\Administrator\Desktop\python")
 
 
 #%% Hazırlık (hazır verildi, sadece çalıştır)

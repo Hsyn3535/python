@@ -15,15 +15,15 @@ kayitlar = [
 #%% Soru 1 — Neredeyim?
 # Çalışma klasörünü yazdır. Sonra "sut.txt" bu klasörde var mı, os.listdir()
 # kullanarak kontrol et ve sonucu True/False olarak yazdır.
-# Klasör 01-temeller değilse os.chdir ile oraya geç (yoldaki ters bölüye dikkat).
+# Klasör 01-temeller\veri değilse os.chdir ile oraya geç (yoldaki ters bölüye dikkat).
 #
 # Beklenen (ilk çalıştırmada):
-# C:\Users\Administrator\Desktop\python-ogrenme\01-temeller
+# C:\Users\Administrator\Desktop\python\01-temeller\veri
 # False
 #
 # Not: En sondaki F5'te burada True göreceksin. Nedenini bir yorum satırıyla yaz.
 
-os.chdir(r"C:\Users\Administrator\Desktop\python-ogrenme\01-temeller")
+os.chdir(r"C:\Users\Administrator\Desktop\python\01-temeller\veri")
 print(os.getcwd())
 
 print("sut.txt" in os.listdir())
