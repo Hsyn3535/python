@@ -68,4 +68,5 @@
 20.12.2026 | DataLemur 209 (NULL) | 15 dk
 21.12.2026 | DataLemur 210 (CASE) | 35 dk
 21.12.2026 | Kaggle Pandas ders 6 anlatım (ders6_ad_birlestirme.py) | 35 dk
-sonraki adim: ders 5-6 çiftlik alıştırması, DataLemur 211 (JOINS)
+25.12.2026 | DataLemur 211 (JOINS) | 45 dk
+sonraki adim: ders 5-6 çiftlik alıştırması, DataLemur 212 (DATE FUNCTIONS)

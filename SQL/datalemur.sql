@@ -200,3 +200,25 @@ WHEN device_type = 'phone' OR device_type = 'tablet' THEN 1
 ELSE NULL
 END) AS mobile_views
 FROM viewership;
+
+
+--211 SQL JOINS
+
+
+--Assume you're given the tables containing info about Robinhood users, and the stock trades they placed.
+--Use a JOIN to output all the information from the trades table joined to the users table.
+
+SELECT *
+FROM trades
+INNER JOIN users
+ON trades.user_id = users.user_id;
+
+
+--Write a query to return the IDs of the Facebook pages that have zero likes. The output should be sorted in ascending order based on the page IDs.
+
+SELECT pages.page_id
+FROM pages
+LEFT JOIN page_likes
+  ON pages.page_id = page_likes.page_id
+WHERE page_likes.page_id IS NULL
+ORDER BY page_id ASC;
